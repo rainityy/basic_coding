@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&family=Chewy&family=M+PLUS+Rounded+1c&family=Murecho:wght@100..900&display=swap" rel="stylesheet">
+    <title>Table Form</title>
+</head>
+<body>
+    <div class="tableform">
+        <div class="table">
+            <h1><u>1.TABLE</u></h1>
+            <h2>対戦結果</h2>
+            <p class="p1">第73回JABA九州大会</p><br>
+            <p>2021年5月9日(日) 9:00</p><br>
+            <p>試合会場：オーヴィジョンスタジアム下関</p><br>
+            <table class="table1">
+            <tr>
+                <th>チーム名</th>
+                <th>1</th>
+                <th>2</th>
+                <th>3</th>
+                <th>4</th>
+                <th>5</th>
+                <th>6</th>
+                <th>7</th>
+                <th>8</th>
+                <th>9</th>
+                <th>計</th>
+            </tr>   
+            <tr>
+                <td>パナソク</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>1</td>
+                <td>0</td>
+                <td>3</td>
+                <td>0</td>
+                <td>3</td>
+                <td>7</td>
+            </tr>
+            <tr>
+                <td>Honda熊本</td>
+                <td>0</td>
+                <td>1</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>1</td>
+            </tr>
+            </table>
+            <br>
+            <table class="table2">
+            <tr>
+                <th rowspan="2">バッテリー</th>
+                <th>Honda熊本</th>
+                <th>パナソニック</th>
+            </tr>
+            <tr>
+                <td class="left">投手：島袋、福田、横川、内田、高山、中津
+                    <br>捕手：竹葉
+                </td>
+                <td rowspan="2" class="left">投手：榎本 捕手：川上</td>
+            </tr>
+            </table>
+        </div>
+        <div class="form">
+            <br>
+            <h1><u>2.FORM</u></h1>
+            <h2>お問い合わせ</h2>
+            <form>
+                <label for="name">お名前 <code>[必須]</code></label>
+                <input type="text" id="name" name="name" required>
+                <label for="email">メールアドレス <code>[必須]</code></label>
+                <input type="email" id="email" name="email" required>
+                <label for="phone">電話番号 [任意]</label>
+                <input type="text" id="phone" name="phone">
+                <label for="needs">ご用件 <code>[必須]</code></label>
+                <select id="needs" name="needs" required>
+                    <option value="" disabled selected>選択してください</option>
+                    <option value="bookpersonal">書籍についてのご質問(個人のお客様)</option>
+                    <option value="bookstore">書籍についてのご質問(取次・書店様)</option>
+                    <option value="bookmedia">書籍についてのご質問(取次・書店様)</option>
+                    <option value="baito">アルバイト・パートに関するお問い合わせ</option>
+                    <option value="jobreq">仕事のご依頼・お問い合わせ</option>
+                    <option value="reqstaff">外部スタッフのご希望(フリーの方、制作会社様)</option>
+                    <option value="other">その他のお問合せ</option>
+                </select>
+                <label for="details">お問い合わせ内容 <code>[必須]</code></label><br><br>
+                <textarea id="details" name="details" rows="5" cols="50" required></textarea><br>
+                <button type="button">確認</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

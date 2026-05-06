@@ -1,0 +1,83 @@
+body {
+    background-color: #aa7f66;
+    width: 1080px;
+    margin: auto;
+    height: auto;
+}
+
+.container {
+    position: relative;
+    color: rgb(255, 255, 255);
+    font-size: 75px;
+    font-family: "Titan One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-shadow: 5px 5px #443025;
+}
+
+.text {
+    position: absolute;
+    text-align: center;
+    top: 50px;
+    left: 50px;
+}
+
+.deer {
+    width: 1080px;
+    margin: auto;
+    border-radius: 20px;
+}
+
+.feline, .canine, .bird {
+    background-color: #efc7b1;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    font-family: "Gelasio", serif;
+}
+
+img {
+    width: 440px;
+    display: inline-flex;
+    margin: 35px;
+    border-radius: 10px;
+}
+
+h2 {
+    font-size: 40px;
+    text-decoration: underline;
+    color: #7f5836;
+    text-align: center;
+}
+
+.right {
+    position: absolute;
+    font-size: 30px;
+    right: 490px;
+    font-family: "Gelasio", serif;
+    color: #7f5836;
+}
+
+.left {
+    position: absolute;
+    font-size: 30px;
+    left: 490px;
+    font-family: "Gelasio", serif;
+    color: #7f5836;
+}
+
+footer {
+    text-align: center;
+    padding: 3px;
+    background-color: #7f5836;
+    color: white;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    font-size: 20px;
+    font-family: "Gelasio", serif;
+}
+
+a:link, a:visited {
+    color: white;
+}

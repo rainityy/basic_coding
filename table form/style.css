@@ -1,0 +1,95 @@
+body {
+  background-color: rgb(139, 134, 181);
+  margin: auto;
+}
+
+table, th, td {
+    text-align: center;
+    padding: 5px;
+    font-family: "M PLUS Rounded 1c", sans-serif;
+}
+
+th {
+  background-color: rgb(160, 152, 232);
+}
+
+table {
+  width: 100%;
+  text-align: center;
+  border:  1px solid;
+}
+
+.table1 {
+  height: 150px;
+}
+
+.left {
+  text-align: left;
+}
+
+.tableform {
+  width: 990px;
+  height: auto;
+  background-color: rgb(249, 254, 255);
+  border-radius: 20px;
+  margin: auto;
+  padding: 30px;
+}
+
+h1 {
+  margin: 1px;
+  font-size: 40px;
+  font-family: "M PLUS Rounded 1c", sans-serif;
+}
+
+h2 {
+  margin: 1px;
+  font-size: 40px;
+  font-family: "M PLUS Rounded 1c", sans-serif;
+}
+
+p {
+  margin: 1px;
+  font-size: 20px;
+  font-family: "M PLUS Rounded 1c", sans-serif;
+}
+
+.p1 {
+  font-size: 30px;
+  font-family: "M PLUS Rounded 1c", sans-serif;
+}
+
+label, select, option {
+  font-family: "M PLUS Rounded 1c", sans-serif;
+  font-size: 20px;
+}
+
+input, select, textarea {
+  padding: 12px;
+  margin: 10px 0;
+  box-sizing: border-box;
+  width: 100%;
+  background-color: rgb(193, 187, 247);
+}
+
+button {
+  font-size: 25px;
+  color: rgb(249, 254, 255);
+  margin: 10px 0;
+  background-color: rgb(193, 187, 247);
+  display: block;
+  width: 150px;
+  height: 50px;
+  cursor: pointer;
+  transition-duration: 0.4s;
+  border-radius: 10px;
+}
+
+button:hover {
+    background-color: rgb(154, 149, 198);
+    color: white;
+}
+
+code {
+  color: rgb(241, 73, 101);
+}
